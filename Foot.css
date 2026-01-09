@@ -1,0 +1,36 @@
+footer {
+background: linear-gradient(90deg, 
+           rgba(0, 0, 0, 1) 12%, 
+           rgba(7, 36, 108, 1) 41%, 
+           rgba(57, 8, 101, 1) 68%, 
+           rgba(113, 9, 47, 1) 91%);
+    box-shadow: 5px 10px 12px 17px black;
+    margin-top: 7rem;
+    padding-bottom: 10px;
+}
+
+#logo-zrc-store {
+    width: 25rem;
+}
+
+.zrc-store-icon {
+    margin-top: 1px;    
+}
+
+#email-text {
+    color: rgb(255, 196, 4);
+    text-align: center;
+}
+
+.iconclop {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+#icon-app {
+    width: 30px;
+    height: 30px;
+    margin-left: 10px;
+}
